@@ -24,7 +24,7 @@ def main():
 
         choice = input("Enter your choice: ")
 
-        # 1. Add Student
+        #Add Student
         if choice == "1":
             name = input("Enter student name: ")
             roll_no = input("Enter roll number: ")
@@ -36,7 +36,7 @@ def main():
                 students.append(student)
                 print("Student added successfully.")
 
-        # 2. Mark Attendance
+        #Mark Attendance
         elif choice == "2":
             roll_no = input("Enter roll number: ")
             student = find_student_by_roll(students, roll_no)
@@ -56,7 +56,7 @@ def main():
             student.add_attendance(record)
             print("Attendance marked successfully.")
 
-        # 3. View Attendance Report
+        #View Attendance Report
         elif choice == "3":
             roll_no = input("Enter roll number: ")
             student = find_student_by_roll(students, roll_no)
@@ -67,7 +67,7 @@ def main():
 
             analyzer.generate_report(student)
 
-        # 4. Low Attendance Students
+        #Low Attendance Students
         elif choice == "4":
             low_attendance = analyzer.get_low_attendance_students(students)
 
@@ -78,7 +78,7 @@ def main():
                 for student in low_attendance:
                     print(f"{student.name} ({student.roll_no})")
 
-        # 5. Exit
+        #Exit
         elif choice == "5":
             print("Exiting system. Attendance anxiety resolved.")
             break

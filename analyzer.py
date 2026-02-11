@@ -42,4 +42,4 @@ class AttendanceAnalyzer:
             print(f"{record.date}   {record.status}")
 
         if percentage < 75:
-            print("\n⚠️ Warning: Attendance below required limit.")
+            print("\n Warning: Attendance below required limit.")
